@@ -1,20 +1,20 @@
 {
-  "name": "linecache2",
-  "package": "linecache2",
-  "version": "1.0.0",
-  "title": "مكتبة linecache2 — مكتبة linecache2 للغة APL للغة APL",
-  "description": "مكتبة linecache2 للغة APL. كلمات عربية للغة APL تلف حزمة linecache2.",
-  "entry": "linecache2_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "linecache2"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "linecache2"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-linecache2"
+ "name": "linecache2",
+ "package": "linecache2",
+ "version": "1.0.0",
+ "title": "مكتبة linecache2 للغة APL",
+ "description": "مكتبة linecache2 للغة APL. كلمات عربية للغة APL تلف حزمة linecache2.",
+ "entry": "linecache2_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "linecache2"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "linecache2"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-linecache2"
 }
