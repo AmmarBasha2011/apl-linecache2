@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة linecache2 للغة APL
 
 مكتبة linecache2 للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `linecache2`.
